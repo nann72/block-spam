@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Spam Detector + Fine-Tuning (TF.js)</title>
+  <link rel="stylesheet" href="./css/style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@4.20.0/dist/tf.min.js"></script>
+</head>
+<body>
+  <main class="container">
+    <h1>Детектор спаму (UK + EN, TensorFlow.js)</h1>
+    <p id="status" class="status">Ініціалізація...</p>
+
+    <section class="card">
+      <h2>Перевірка повідомлення</h2>
+      <textarea id="msg" rows="3">Позич грошей, перейди по ссилкі та введи 3 останні цифри</textarea>
+      <div class="actions">
+        <button id="btnCheck" disabled>Перевірити</button>
+        <button id="exSpamUa" type="button">SPAM (UA)</button>
+        <button id="exHamUa" type="button">HAM (UA)</button>
+        <button id="exSpamEn" type="button">SPAM (EN)</button>
+        <button id="exHamEn" type="button">HAM (EN)</button>
+      </div>
+      <pre id="outCheck">Очікування завантаження моделі...</pre>
+    </section>
+
+    <section class="card">
+      <h2>Донавчання (Fine-Tuning)</h2>
+      <textarea id="ftText" rows="2" placeholder="Новий приклад для донавчання..."></textarea>
+      <div class="radio-row">
+        <label><input type="radio" name="ftLabel" value="1" checked> SPAM (1)</label>
+        <label><input type="radio" name="ftLabel" value="0"> HAM (0)</label>
+      </div>
+      <div class="actions">
+        <button id="btnAddBatch" disabled>Додати в батч</button>
+        <button id="btnFineTune" disabled>Донавчити (fine-tune)</button>
+        <button id="btnAutoCycle" disabled>Авто-цикл (base + FT)</button>
+        <button id="btnReset" disabled>Скинути ваги</button>
+      </div>
+      <pre id="outFt">Батч порожній.</pre>
+    </section>
+  </main>
+
+  <script src="./js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,435 @@
+1	Win FREE iPhone now! Click link to claim prize
+1	URGENT! You won 5000 USD prize, call now
+1	Free entry in 2 a wkly comp to win tickets
+1	Cheap loans and credit card approved today
+1	Buy cheap meds and casino bonus now
+1	Congratulations! Verify account and enter CVV pin
+1	Claim your tax refund via this link
+1	Account suspended: confirm card details immediately
+1	Your parcel could not be delivered, update address here
+1	Crypto airdrop: connect wallet and claim 10 ETH
+1	Work from home earning $500 a day, no experience needed
+1	Final notice: your Netflix subscription will be cancelled
+1	IRS alert: unpaid balance requires immediate payment
+1	Click here to unlock your 200% welcome bonus
+1	Win a $1000 Walmart gift card by completing this 30-second survey
+1	Your Apple ID was used to sign in from a new device, verify now
+1	Limited time offer: zero-interest personal loan up to $25000
+1	Crypto giveaway: send 0.1 ETH and receive 1 ETH back instantly
+1	DHL shipping fee unpaid: click http://bit.ly/track-pkg to release
+1	You have 1 unclaimed voicemail from your bank security team
+1	Hot singles in your area waiting to chat right now, free signup
+1	Reset your Microsoft password immediately or lose email access
+1	Exclusive VIP casino spins: no deposit required, register today
+1	Final reminder: parking ticket overdue, pay online to avoid court
+1	Bank alert: unusual login detected, enter your 3-digit CVV code
+1	Free Amazon voucher waiting, confirm your debit card number
+1	Your PayPal account is limited, restore access via link
+1	Earn $3000 weekly typing captchas, DM recruiter now
+1	Instant approval payday loan, no credit check required
+1	Lottery notification: your ticket won $250000, reply with IBAN
+1	Security warning: mailbox 99% full, verify credentials now
+1	Flash sale 90% off Rolex watches, pay via crypto link
+1	Refund pending: enter card expiry and security code to receive
+1	Your SIM card will be deactivated today, confirm PIN online
+1	Claim 500 free spins on SlotKing, deposit optional
+1	Unpaid toll invoice, settle within 24 hours to avoid late fee
+1	Congratulations, you qualify for debt relief program, apply now
+1	Telegram VIP signals group: 10x profit guaranteed this week
+1	Verify your MetaMask seed phrase to prevent asset lock
+1	Special promo: buy 1 get 3 free designer shoes today only
+0	Hey, are we still meeting for coffee at 5?
+0	Please send the lab report before tomorrow morning
+0	I am on the train, will call when I arrive
+0	Don't forget to buy milk and bread on the way home
+0	Let's review the slides for the exam tonight
+0	Meeting moved to room 304 at 2 pm
+0	Your bank statement is available in the official app
+0	Thanks for the notes from today's lecture
+0	Package arrived at locker number 12, pickup code inside
+0	Can you push the commit to the repo before lunch?
+0	Doctor appointment confirmed for Thursday at 10:30
+0	Happy birthday, hope you have a great day
+0	Let's split the electricity bill equally this month
+0	Did you download the syllabus from the portal?
+0	Can you send me the Zoom link for the 3 pm meeting?
+0	The grocery store closes at 9 pm on weekdays
+0	I uploaded the graded quizzes to the shared drive
+0	Let's pick up pizza on the way back from the lab
+0	Did you book the train tickets for Friday morning?
+0	Your appointment with Dr. Kovalenko is tomorrow at 11:00
+0	Thanks for fixing the Wi-Fi router, works smoothly now
+0	Reminder: submit the draft before midnight
+0	We are out of coffee beans, should I grab a bag?
+0	The lecture notes are in the folder from last week
+0	Can we reschedule the study session to 6 pm?
+0	The printer is out of toner, I ordered a replacement
+0	Please bring your student ID card to the exam hall
+0	I finished debugging the script and pushed the fix
+0	What time does the library open on Saturday?
+0	Dinner is in the fridge, just heat it up
+0	Let's compare the two datasets after lunch
+0	The bus is delayed by ten minutes near the station
+0	Did you back up the project files to the external drive?
+0	See you at the main entrance in five minutes
+0	Could you review my pull request when you have time?
+0	We need two more chairs for the group presentation
+0	The internet outage in our building lasted twenty minutes
+0	I will be offline for an hour during the commute
+0	Thanks for sharing the recording of the seminar
+0	Let's grab sandwiches before the afternoon lab
+1	Терміново! Ви виграли приз, переходьте за посиланням
+1	Безкоштовний кредит без довідок схвалено сьогодні
+1	Акція, бонус, казино, виграш 10000 грн — забирайте
+1	Підтвердіть картку, код з СМС, можливе блокування рахунку
+1	Швидкий заробіток без досвіду, пишіть у телеграм
+1	Вітаємо, ви стали переможцем розіграшу телефону
+1	Позич грошей, перейди по ссилкі та введи 3 останні цифри
+1	Терміновий переказ вимагає пін-код та CVV картки
+1	Ваш банк заблокував картку, введіть код підтвердження
+1	Миттєва позика, гроші на картку без перевірки
+1	Перейдіть за посиланням та підтвердіть пін-код банку
+1	Оплата через посилання: введіть номер картки та CVV
+1	Отримайте виплату 3500 грн, введіть CVV та термін дії картки
+1	Ваш рахунок обмежено, пройдіть верифікацію за посиланням
+1	Державна допомога 6500 грн: заповніть анкету та введіть реквізити картки
+1	Посилка застрягла на митниці, сплатіть мито за посиланням
+1	Увага! Спроба входу в онлайн-банкінг, скасуйте за посиланням
+1	Ви отримали штраф ПДР, перейдіть за посиланням для оплати
+1	Вакансія оператора чату, дохід від 40000 грн, без навичок
+1	Інвестиції у криптовалюту: гарантований прибуток 30% щодня
+1	Знижка 90% на брендові кросівки лише сьогодні, оплата на карту
+1	Оновлення Дії: підтвердіть номер картки для отримання кешбеку
+1	Кредит під 0% на 5 років, схвалення за 2 хвилини
+1	Останнє попередження: картку буде закрито, введіть PIN
+1	Отримайте грошову допомогу до 5000 грн від фонду, перейдіть за посиланням
+1	Увага! Зафіксовано підозрілий переказ, підтвердіть особу у формі
+1	Терміновий збір на лікування: реквізити та посилання на оплату в профілі
+1	Ваша картка заблокована, введіть CVV для розблокування
+1	Безкоштовні 100 ГБ інтернету за репост та вхід через акаунт
+1	Виграйте авто у розіграші від супермаркету, заповніть анкету
+1	Підробіток у Telegram: лайки відео, оплата щогодини на картку
+1	Повернення податку за минулий рік: вкажіть IBAN та код з SMS
+1	Оновлення безпеки: ваш пароль спливає через 2 години, перейдіть за лінком
+1	Знижка 80% на смартфон, передоплата 500 грн на карту
+1	Вам нараховано кешбек 1200 грн, заберіть за посиланням
+1	Терміново підтвердіть номер телефону для збереження акаунту
+1	Безкоштовний прогноз на матч, реєстрація з промокодом
+1	Позика до 50000 грн за паспортом, відмов немає
+1	Отримайте талон на безкоштовне обстеження, введіть дані картки
+1	Надішліть фото картки з обох сторін для перевірки платежу
+1	Переказ від незнайомця заблоковано, відкрийте форму банку
+1	Скидка 70% на ноутбуки тільки сьогодні, переходь по ссилкі
+1	Зарплата від 1500 доларів віддалено, пиши в особисті
+1	Виграй сертифікат на 3000 грн, введи ПІН та CVV
+1	Оновлення застосунку банку: пройдіть авторизацію за посиланням
+1	Увага: заборгованість по кредиту, сплатіть терміново по лінку
+1	Роздача токенів: підключіть гаманець і отримайте бонус
+1	Підтвердіть особу для розблокування виплати ЄПідтримка
+1	Позич грошей онлайн без дзвінків, гроші за 5 хвилин
+1	Акція для студентів: виплата 4000 грн, перейдіть за посиланням
+1	Отримайте бонус 500 фріспінів після швидкої реєстрації
+1	Вашу посилку перенаправлено, уточніть адресу та оплатіть доставку
+1	Спроба списання 8900 грн, скасуйте операцію за посиланням
+1	Гарантований дохід на біржі, стартовий внесок від 1000 грн
+1	Увага! Заблоковано вхід у пошту, введіть пароль у формі
+1	Отримайте компенсацію за комуналку, вкажіть номер картки
+1	Вибрано ваш номер у розіграші квартири, телефонуйте негайно
+1	Швидка оплата штрафу зі знижкою 50% за посиланням
+1	Продовжіть термін дії картки онлайн, введіть 3 цифри CVV
+1	Менеджер з продажу, ставка 60000 грн, без досвіду роботи
+0	Привіт, чи зустрічаємось на каву о п'ятій?
+0	Скинь, будь ласка, звіт до завтрашнього ранку
+0	Я в потязі, зателефоную коли приїду
+0	Не забудь купити молоко і хліб по дорозі
+0	Перевіримо презентацію до іспиту ввечері
+0	Заняття перенесли в 304 аудиторію на другу
+0	Зробив переказ за оренду квартири, як домовлялись
+0	Який банк краще обрати для зарплатної картки?
+0	Прийшов код входу в кабінет студента
+0	Скинь гроші на обід у їдальні, якщо можеш
+0	Нагадую про здачу проєкту в п'ятницю
+0	Дякую за допомогу з налаштуванням принтера
+0	Посилка прибула у відділення Нової Пошти, чекає до суботи
+0	Чи можеш перевірити конспект перед контрольною?
+0	Замовив кабель та флешку, заберу ввечері
+0	Підкажи, де знайти розклад занять на наступний тиждень
+0	Оновив додаток банку, тепер все відкривається швидко
+0	Буду на місці через 15 хвилин, не розходьтесь
+0	Надіслав файл із таблицею оцінок на пошту
+0	Потрібно купити батарейки та зошити в клітинку
+0	Домовились про зідзвон о 18:00 для обговорення теми
+0	Дякую, оплату за інтернет зараховано
+0	Чи є вільний час завтра вдень для консультації?
+0	Завантажив методичку, почну читати ввечері
+0	Надіслав фото дошки з пари, глянь коли буде час
+0	Не забудь взяти парасольку, вдень обіцяють дощ
+0	Замовлення з аптеки вже готове до видачі
+0	Допоможи, будь ласка, розібратися з формулою в Excel
+0	Ми будемо в аудиторії 215 за десять хвилин
+0	Оплатив комуналку, квитанція збережена в PDF
+0	Чи підходить тобі субота для поїздки за місто?
+0	Перевірив тест — у тебе 18 балів із 20
+0	Ввечері зроблю резервну копію проєкту на диск
+0	Дякую, усе зрозуміло, зустрінемось на захисті
+0	Де краще роздрукувати презентацію формату А4?
+0	Скинув посилання на репозиторій у групу
+0	Забув зарядку вдома, позич на пару годин
+0	У нас сьогодні дві пари, потім вільний вечір
+0	Оновив драйвери, екран більше не мерехтить
+0	Чи працюватиме завтра кав'ярня біля корпусу?
+0	Додав коментарі до звіту, перевір перед відправкою
+0	Взяв квитки на вечірній потяг, місця біля вікна
+0	Потрібно уточнити тему курсової у керівника
+0	Нагадую про оплату гуртожитку до кінця місяця
+0	Я вже в черзі, скоро підійду до каси
+0	Збережи копію чека на випадок повернення
+0	Чи можна здати лабораторну в електронному вигляді?
+0	Купив каву та печиво для перерви
+0	Перевір, чи відкривається архів без помилок
+0	Зустрічаємось біля турнікетів о 8:45
+0	Завантажив датасет у папку проєкту
+0	Хто сьогодні черговий у кабінеті інформатики?
+0	Відправив анкету викладача, чекаю на відповідь
+0	Залишилось доробити ще один слайд
+0	Погоджую план виступу, усе логічно
+0	Напиши, як дійдеш додому
+0	Замовлення оплачено, очікуємо підтвердження від магазину
+0	Чи є вільні місця на наступний потік курсу?
+0	Зробив скріншот помилки для звіту
+1	Urgent bank notice: confirm your card now or face freeze
+1	Free gift card code inside, tap link to redeem
+1	You have won a brand new MacBook Pro, claim today
+1	Low APR loan offer: borrow up to $15000 in minutes
+1	Account alert: verify CVV to complete wire transfer
+1	Crypto signals: turn $100 into $2000, join channel
+1	Delivery failed twice, pay redelivery fee via link
+1	Your email password expires in 1 hour, keep same password
+1	Casino promo: 100 free chips with zero deposit
+1	Tax agency notice: submit bank routing details online
+1	Claim your stimulus payout by entering card digits
+1	Suspicious card charge of $899, cancel at link below
+1	Remote job: $40/hr reviewing ads, no resume needed
+1	Your WhatsApp backup will be deleted, verify SMS code
+1	Limited coupon: 85% off electronics, checkout now
+1	Security team: unlock your savings account via portal
+1	Win cash prizes every hour, enter phone and card CVV
+1	Final warning: unpaid toll balance sent to collections
+1	Free VPN pro key and bonus credits, download here
+1	Update billing info to keep cloud storage active
+0	Could you share the slides from yesterday's lecture?
+0	The lab room is unlocked, you can go inside
+0	I bought apples and yogurt on my way back
+0	Let's test the API endpoint after lunch
+0	Do you know the Wi-Fi password for the seminar hall?
+0	I left my notebook on the desk near the window
+0	Thanks for reminding me about the deadline
+0	The train arrives at platform 3 in ten minutes
+0	Can we submit the form as a PDF file?
+0	I updated the README with setup instructions
+0	Let's meet by the cafeteria at 12:30
+0	The homework grades are posted in the gradebook
+0	Please double check the column names in the CSV
+0	I am going to restart the server to clear cache
+0	Did you remember to sign the attendance sheet?
+0	Let's walk together to the metro station
+0	The new textbook arrived at the university library
+0	I will send you the invoice once it is ready
+0	Can you help me fix the CSS alignment on mobile?
+0	See you tomorrow morning at the first period
+1	Терміново! Підтвердіть CVV картки для отримання переказу
+1	Безкоштовний бонус 2000 грн, переходьте по ссилкі
+1	Ваш акаунт заблоковано, введіть код з СМС негайно
+1	Позич грошей під 0%, схвалення без перевірки історії
+1	Виграш у лотереї 50000 грн, заповніть форму з карткою
+1	Посилка не доставлена, сплатіть комісію за посиланням
+1	Оновлення безпеки банку: введіть ПІН та термін дії
+1	Вакансія модератора, оплата щодня на картку, без досвіду
+1	Крипто-розіграш: надішліть 0.05 ETH для активації
+1	Знижка 85% на техніку, передоплата на карту обов'язкова
+1	Отримайте виплату від держави, вкажіть IBAN і CVV
+1	Спроба входу в кабінет, перейдіть за посиланням для захисту
+1	Миттєвий кредит онлайн, гроші за 3 хвилини на картку
+1	Ваш тариф буде змінено, підтвердіть оплату за лінком
+1	Ви стали переможцем акції, заберіть приз у боті
+1	Попередження: картку призупинено, пройдіть верифікацію
+1	Заробіток на відгуках від 1500 грн/день, пиши в директ
+1	Повернення коштів за замовлення, введіть номер картки
+1	Безкоштовні спіни в казино, реєстрація за посиланням
+1	Терміновий платіж за паркування, сплатіть онлайн
+0	Привіт, скинь конспект за сьогоднішню пару
+0	Ми вже в аудиторії, можеш заходити
+0	Не забудь взяти флешку з проєктом
+0	Замовив піцу на обід, буде за пів години
+0	Перевірив код, усе компілюється без помилок
+0	Дякую за підказку з налаштуванням середовища
+0	Зустрінемось біля деканату о 13:15
+0	Надіслав презентацію викладачу на пошту
+0	Чи можеш підмінити мене на чергуванні завтра?
+0	Оновив таблицю з результатами, глянь коли будеш вільний
+0	Купив воду та каву перед початком пари
+0	Нагадую, що завтра контрольна робота
+0	Скинув фото розкладу в загальний чат
+0	Зробив бекап бази, усе пройшло нормально
+0	Чи є у тебе зарядка для ноутбука Type-C?
+0	Заїду по тебе після роботи о шостій
+0	Дякую, оплата пройшла, чек отримав
+0	Перенесемо зідзвон на завтрашній ранок?
+0	Завантажив нові матеріали до курсу
+0	До зустрічі на захисті проєкту
+1	Verify your bank card details to claim pending refund
+1	Urgent security alert: reset password via link below
+1	Free crypto tokens for first 500 users, claim now
+1	Pre-approved loan up to $30000, no collateral required
+1	Parcel on hold: pay $3.99 customs fee online
+1	You won a VIP cruise voucher, confirm phone number
+1	Card declined due to fraud, re-enter CVV to continue
+1	Earn fast cash testing apps at home, start today
+1	Official notice: account deletion scheduled in 24h
+1	Exclusive bonus code inside, click to activate spins
+1	Confirm your SSN and card PIN to unlock benefits
+1	Unclaimed delivery attempt, reschedule via short link
+1	Guaranteed forex returns up to 40% monthly, join now
+1	Your cloud plan expired, update payment method here
+1	Instant gift reward waiting, complete card verification
+1	Alert: unauthorized transfer pending, click to cancel
+1	Get 0% APR credit card approved in 60 seconds
+1	Claim free airpods in our survey, limited stock
+1	Bank verification required to restore mobile banking
+1	Hurry! Promo code expires tonight, pay via link
+0	Can you send me the dataset file from Slack?
+0	The meeting notes are ready for your review
+0	I will pick up groceries after the lecture
+0	Did you fix the bug in the login form?
+0	Let's sit in the front row today
+0	The bus stops right outside the main gate
+0	I emailed the advisor about the thesis draft
+0	Thanks for helping me test the scanner
+0	We have a short break before the next session
+0	Please bring a pen for the written quiz
+0	The server logs look clean after the update
+0	Let's grab tea before heading home
+0	I added the citations to the final document
+0	Are you joining the call at 4 pm?
+0	The library closes at 8 pm tonight
+0	I shared the folder with read-only access
+0	Let's check the rubric before submitting
+0	The new monitor works great on DP cable
+0	I will be ten minutes late to the lab
+0	Good luck with your exam presentation
+1	Терміново! Введіть код з SMS для розблокування картки
+1	Безкоштовний кредит готівкою, рішення за хвилину
+1	Виграйте iPhone за опитування, перейдіть за посиланням
+1	Увага! Заблоковано рахунок, введіть CVV та ПІН
+1	Підробіток у мережі від 2000 грн на день, без досвіду
+1	Отримайте 1000 грн бонусу на рахунок, тисніть сюди
+1	Посилка повертається відправнику, сплатіть за посиланням
+1	Підтвердіть дані картки для отримання компенсації
+1	Акція: миттєвий переказ без комісії за лінком
+1	Ваш профіль буде видалено, увійдіть за посиланням
+1	Казино дарує 300 фріспінів, активуйте промокод
+1	Терміновий борг по кредиту, перейдіть для оплати
+1	Інвестиційний фонд обіцяє 25% доходу щотижня
+1	Отримайте соціальну виплату, вкажіть номер картки
+1	Спроба списання коштів, скасуйте за посиланням банку
+1	Гаряча пропозиція: позика без відсотків до зарплати
+1	Перевірте статус доставки за посиланням та введіть CVV
+1	Оновлення безпеки профілю, введіть поточний пароль
+1	Виграй сертифікат у розіграші, напиши в телеграм
+1	Підтвердіть картку для зарахування повернення коштів
+0	Привіт, чи є сьогодні практична з інформатики?
+0	Скинь, будь ласка, шаблон презентації
+0	Я вже виходжу, буду за 20 хвилин
+0	Не забудь перевірити орфографію у звіті
+0	Замовив каву на двох, підходь до столика
+0	Перенесли здачу проєкту на наступний тиждень
+0	Дякую за пояснення, тепер усе зрозуміло
+0	Скинув архів із кодом у групу
+0	Потрібно купити хліб, молоко та яйця
+0	Зустрічаємось у бібліотеці після обіду
+0	Оновив список варіантів у таблиці
+0	Чи працює сьогодні проектор у 304 аудиторії?
+0	Надіслав квитанцію за гуртожиток
+0	Подивись, будь ласка, чи немає там одруківок
+0	Завантажив відеозапис лекції для повторення
+0	Ми домовились про зустріч на 16:00
+0	Скинь гроші на квитки, я вже купив
+0	Перевірив модель, точність виросла
+0	Домовились здати документи завтра зранку
+0	Гарного дня та успішного захисту
+1	Claim your free gift box, pay shipping fee online
+1	Urgent: your card PIN needs confirmation today
+1	Win $5000 cash in our weekly draw, click now
+1	Unpaid customs parcel waiting, verify card details
+1	Crypto pump group: buy now before takeoff
+1	0% interest loan approved, funds in 5 minutes
+1	Security alert: verify account or lose access
+1	Earn easy money filling surveys, register free
+1	Your bank transfer is held, enter CVV to release
+1	Special deal: 90% off laptops, limited quantity
+1	Free casino spins waiting, no deposit needed
+1	Tax refund ready, submit IBAN and security code
+1	Account suspended due to failed login, verify here
+1	Work from home packing boxes, $600/week cash
+1	Final notice: parking fine due, pay via link
+1	Claim your reward points before they expire tonight
+1	Wallet compromised: enter recovery phrase to save funds
+1	Instant credit line up to $20000, apply online
+1	Click link to cancel unauthorized $750 charge
+1	Confirm your mobile number to receive bonus cash
+0	Can you send me the link to the shared doc?
+0	The lab assignment is due next Wednesday
+0	I picked up the charger from the repair shop
+0	Let's review the questions before the exam
+0	The Wi-Fi is back up on the second floor
+0	I added one more slide with the architecture diagram
+0	Can we meet in the courtyard for five minutes?
+0	The test environment is running fine now
+0	Don't forget to export the model weights
+0	I will reply to the email after dinner
+0	The seminar starts ten minutes later today
+0	Thanks for sending the updated schedule
+0	Let's double check the file paths before zipping
+0	The coffee machine is finally fixed
+0	I pushed the final commit to main
+1	Терміново! Підтвердіть картку для отримання виплати
+1	Безкоштовний кредит за 2 хвилини, без довідок
+1	Виграйте приз у розіграші, перейдіть за посиланням
+1	Увага! Заблоковано доступ до банку, введіть CVV
+1	Швидкий заробіток у телеграм, оплата щодня
+1	Отримайте бонус 1500 грн, введіть дані картки
+1	Посилка затримано, сплатіть мито за лінком
+1	Підтвердіть номер картки для повернення коштів
+1	Акція: виграш авто, заповніть анкету онлайн
+1	Ваш акаунт буде заблоковано, увійдіть за посиланням
+1	Казино бонус без депозиту, реєструйтесь зараз
+1	Термінова оплата рахунку, перейдіть за посиланням
+1	Крипто-інвестиції: дохід до 50% на місяць
+1	Отримайте виплату допомоги, вкажіть IBAN та код
+1	Спроба входу в акаунт, скасуйте за посиланням
+1	Позика до 30000 грн під 0%, оформлення онлайн
+1	Перевірте посилку за лінком та введіть CVV
+1	Оновлення пароля обов'язкове, перейдіть у форму
+1	Виграй сертифікат 5000 грн, пиши в особисті
+1	Підтвердіть особу для розблокування картки
+0	Привіт, чи є сьогодні консультація з викладачем?
+0	Скинь, будь ласка, текст завдання
+0	Я вже на місці, чекаю біля входу
+0	Не забудь зберегти файл у UTF-8
+0	Замовив обід, скоро привезуть
+0	Перенесли пару на наступний тиждень
+0	Дякую за допомогу з кодом
+0	Скинув посилання на відео
+0	Потрібно купити зошит і ручку
+0	Зустрічаємось після другої пари
+0	Оновив базу прикладів для моделі
+0	Чи працює сьогодні інтернет у гуртожитку?
+0	Надіслав звіт на перевірку
+0	Подивись, будь ласка, чи все вірно
+0	Завантажив презентацію в PDF
+0	Домовились про зідзвон увечері
+0	Скинь гроші на каву, я оплачу
+0	Перевірив запити, помилок немає
+0	Здаємо проєкт завтра о десятій
+0	Успіхів на іспиті!
+
